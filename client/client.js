@@ -1,5 +1,5 @@
 window.__ModuleLoader__.load({
-	id: "dsh-folder-tree",
+	id: "@zxncjxzg/dsh-folder-tree",
 	factory: (require) => {
 		var module = { exports: {} };
 		var exports = module.exports;

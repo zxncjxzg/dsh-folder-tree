@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.1 — 2026-12-20
+
+- **Fix — plugin activation** — register the client module under the scoped package name `@zxncjxzg/dsh-folder-tree`. The 0.1.0 package kept the old unscoped module id, so boot failed to load it and the filter tabs and folders stayed hidden. Added a regression test that checks the registration id against the package name.
+
 ## 0.1.0 — 2026-12-20
 
 First public release.

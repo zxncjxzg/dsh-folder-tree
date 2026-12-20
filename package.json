@@ -1,6 +1,6 @@
 {
   "name": "@zxncjxzg/dsh-folder-tree",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Folders, tabs, and search for the DeepSeek Harness sidebar: group workspaces and sessions, filter by status, and organize conversations without leaving the sidebar. · 在 DeepSeek Harness 侧栏里用文件夹收纳工作区与对话，以 Tab 筛选、搜索并整理会话。",
   "type": "module",
   "license": "MIT",
