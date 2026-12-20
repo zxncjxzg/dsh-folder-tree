@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img" aria-label="Folder Tree">
+  <rect width="64" height="64" rx="14" fill="#3F9F6E"/>
+  <g fill="none" stroke="#FFFFFF" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M14 20.5c0-1.9 1.5-3.5 3.4-3.5h7.2c1.1 0 2.2.5 2.9 1.5l1.6 2.1h18.4c1.9 0 3.5 1.6 3.5 3.5v13.2c0 1.9-1.6 3.4-3.5 3.4H17.4c-1.9 0-3.4-1.5-3.4-3.4z"/>
+    <path d="M32 39.7v7.8"/>
+    <path d="M22.5 47.5h19"/>
+    <path d="M22.5 47.5v3.2M41.5 47.5v3.2"/>
+  </g>
+  <g fill="#FFFFFF">
+    <rect x="16.5" y="50" width="12" height="5.5" rx="2.2"/>
+    <rect x="35.5" y="50" width="12" height="5.5" rx="2.2"/>
+  </g>
+</svg>
