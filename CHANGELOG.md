@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.1.2 — 2026-12-21
+
+- **Grouped filter views — new session** — every named workspace group header now carries a borderless new-session icon after its count. The icon stays visible at rest, gains a hover background, and shows the shortcut in its tooltip. Clicking it leaves the quick filter, expands the workspace, and opens a blank draft there. The Ungrouped group has no button.
+- **Fix — stylesheet refresh after hot reload** — a plugin module reload now rewrites the text of its existing `<style>` tags instead of skipping them by id, so CSS changes reach an open page without a full reload.
+
 ## 0.1.1 — 2026-12-20
 
 - **Fix — plugin activation** — register the client module under the scoped package name `@zxncjxzg/dsh-folder-tree`. The 0.1.0 package kept the old unscoped module id, so boot failed to load it and the filter tabs and folders stayed hidden. Added a regression test that checks the registration id against the package name.
